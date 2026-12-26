@@ -1,0 +1,27 @@
+{
+  "name": "ソウカイ｜生徒総会の進行・採決・議事録",
+  "short_name": "ソウカイ",
+  "description": "会：名前・日時・場所・議長・副議長・書記・定足数のきまり（構成員の過半数／3分の2など）。学級：名前・在籍・出席。定足数：出席の合計がきまりを満たすかを表示。議案：番号・題名・提案者（生徒会・委員会・学級）・内容・可決に必要な数（出席者の過",
+  "id": "/soukai/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#9333ea",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
